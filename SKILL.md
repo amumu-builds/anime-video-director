@@ -63,7 +63,7 @@
 ## 参考文件
 
 - `references/styles.md`：35 种风格卡（题材12+年代6+构图6+公司11）
-- `references/anime-index.md`：30 部参考番坐标与特征段
+- `references/anime-index.md`：60 部参考番坐标与特征段
 - `references/platforms.md`：即梦/可灵/Seedance/万相编译差异
 - `references/fixes.md`：失败急救与一致性清单
 - `examples/beginner.md`：新手完整示例对话
